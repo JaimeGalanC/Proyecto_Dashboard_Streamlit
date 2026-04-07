@@ -1,0 +1,7 @@
+[theme]
+base="light"
+primaryColor="#6D9E51"
+backgroundColor="#EAE0CF"
+secondaryBackgroundColor="#EAE0CF"
+textColor="#270672"
+baseFontSize=15

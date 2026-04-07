@@ -1,0 +1,23 @@
+.stColumn:has(.stMetric) {
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: [backgroundcolor];
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    justify-content: center;
+    border: 2px solid grey;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.st-key-container-indicadores {
+    position: fixed;          /* fijar metricas */
+    /*background-color: #ada69a;*/
+    left: 50; right: 500;
+    width: 73%;                 /* ocupa todo el ancho del padre */
+    z-index: 100;
+}
+
+.st-key-container-graficas {
+        margin-top: 90px; /* espacio para que el contenido no se superponga */
+    }
